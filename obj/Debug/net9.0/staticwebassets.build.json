@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "Eyxi6Fv0qClwjeJ8dEJdjrHG6Z1cxJn35ly7TC9JTR4=",
+  "Source": "fly",
+  "BasePath": "_content/fly",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
