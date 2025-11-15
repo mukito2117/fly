@@ -1,0 +1,6 @@
+@fly_HostAddress = http://localhost:5064
+
+GET {{fly_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
