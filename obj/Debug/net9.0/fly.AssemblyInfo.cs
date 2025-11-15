@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("fly")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ef49e8a27cfb0ff187414ef7c06742c13f9e6db0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8999e686b244a713255af5f109945cfecc8c9987")]
 [assembly: System.Reflection.AssemblyProductAttribute("fly")]
 [assembly: System.Reflection.AssemblyTitleAttribute("fly")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
