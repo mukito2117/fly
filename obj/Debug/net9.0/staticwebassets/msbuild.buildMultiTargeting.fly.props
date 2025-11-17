@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="../build/fly.props" />
-</Project>
